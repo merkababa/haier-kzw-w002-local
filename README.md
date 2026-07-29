@@ -16,10 +16,22 @@ Verified and tested with:
 - Python 3.14 compatible: Thread-safe implementation for modern HA Core (Docker).
 
 ## Installation
-1. Copy the `haier_kzw_w002` folder to your `/config/custom_components/` directory.
-2. Restart Home Assistant.
-3. Add the integration via Settings -> Devices & Services -> Add Integration.
-4. Enter the AC's IP address and MAC address (12 symbols).
+
+### Method 1: HACS
+Since this is a new repository, you can easily add it to HACS as a Custom Repository:
+1. Open **HACS** in your Home Assistant.
+2. Click on the three dots in the top right corner and select **Custom repositories**.
+3. In the "Repository" field, paste this URL: `https://github.com/ddnlv/haier-kzw-w002-local`
+4. In the "Category" dropdown, select **Integration**.
+5. Click **Add**.
+6. Close the modal, search for "Haier KZW-W002 Local" in HACS, click **Download**, and restart Home Assistant.
+
+### Method 2: Manual
+1. Download this repository as a ZIP.
+2. Copy the `haier_kzw_w002` folder to your `/config/custom_components/` directory.
+3. Restart Home Assistant.
+4. Go to Settings -> Devices & Services -> Add Integration and search for "Haier KZW-W002 Local"
+5. Enter the AC's IP address, MAC address (12 symbols) and name.
 
 ## Maintenance & Contributions
 This project is provided as-is. The author does not provide active support or regular updates.
