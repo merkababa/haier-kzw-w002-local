@@ -26,7 +26,7 @@ Since this is a new repository, you can easily add it to HACS as a Custom Reposi
 5. Click **Add**.
 6. Close the modal, search for "Haier KZW-W002 Local" in HACS, click **Download**, and restart Home Assistant.
 7. Go to Settings -> Devices & Services -> Add Integration and search for "Haier KZW-W002 Local"
-8. 5. Enter the AC's IP address, MAC address (12 symbols) and name.
+8. Enter the AC's IP address, MAC address (12 symbols) and name.
 
 ### Method 2: Manual
 1. Download this repository as a ZIP.
