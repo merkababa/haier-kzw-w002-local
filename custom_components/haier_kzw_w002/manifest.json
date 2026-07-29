@@ -1,0 +1,12 @@
+{
+  "domain": "haier_kzw_w002",
+  "name": "Haier KZW-W002 Local",
+  "version": "1.0.1",
+  "documentation": "https://github.com/ddnlv/haier-kzw-w002-local",
+  "requirements": [],
+  "dependencies": [],
+  "codeowners": ["ddnlv"],
+  "config_flow": true,
+  "iot_class": "local_push",
+  "model_info": "MK-QTWIFI-03 / LS20160119 / 0011800292M"
+}

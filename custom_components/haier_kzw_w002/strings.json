@@ -1,0 +1,18 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Haier KZW-W002 Local",
+        "description": "Enter the IP address of the AC and the MAC address of the KZW-W002 dongle.",
+        "data": {
+          "host": "IP Address",
+          "mac": "MAC Address",
+          "name": "Device Name"
+        }
+      }
+    },
+    "error": {
+      "invalid_mac": "Invalid MAC address. Must be 12 characters (0-9, A-F)."
+    }
+  }
+}
