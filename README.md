@@ -43,6 +43,9 @@ Contributions are welcome! If you have fixed a bug or added features for other m
 2. Submit a Pull Request with your changes.
 For bug reports, please open a GitHub Issue.
 
+## Acknowledgments
+A special thanks to the authors of the Homebridge implementation ([bstuff/haier-ac-remote](https://github.com/bstuff/haier-ac-remote)) whose foundational reverse-engineering work helped make this Home Assistant integration possible.
+
 ## Contact
 Use [GitHub Issues](https://github.com/ddnlv/haier-kzw-w002-local/issues) for all communication. This keeps discussions public and personal contact details private.
 
