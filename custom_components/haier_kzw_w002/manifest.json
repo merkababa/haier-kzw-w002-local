@@ -1,7 +1,7 @@
 {
   "domain": "haier_kzw_w002",
   "name": "Haier KZW-W002 Local",
-  "version": "1.0.1",
+  "version": "1.0.2+fork.1",
   "documentation": "https://github.com/ddnlv/haier-kzw-w002-local",
   "requirements": [],
   "dependencies": [],

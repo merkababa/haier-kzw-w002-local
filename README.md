@@ -15,6 +15,16 @@ Verified and tested with:
 - Swing: Vertical swing support.
 - Python 3.14 compatible: Thread-safe implementation for modern HA Core (Docker).
 
+## Changes in this fork
+This fork (based on upstream commit `be77785`) keeps the protocol and the entity as they were and fixes reliability:
+- Reconnects by itself, with back-off (5 s doubling to 5 minutes, reset after a good reply), also when the first connection at startup fails or the unit stops answering for 60 s. The entity shows as unavailable while disconnected.
+- No busy loop when the unit drops the connection (upstream spun a thread at full CPU and needed a Home Assistant restart).
+- Clean unload and reload: the socket is closed and the worker thread ends.
+- Stream framing: frames are split by the header's length byte, so frames that arrive glued together or split across reads are not lost.
+- Send errors are surfaced: a command that cannot be sent fails the service call with an error instead of being silently dropped, and it is never re-sent later by itself.
+- English labels for the setup form (`translations/en.json`) and the current climate temperature property names (no deprecation warnings on Home Assistant 2026.11+).
+- Unit tests (standard library only): `python -m unittest discover -s tests`.
+
 ## Installation
 
 ### Method 1: HACS
